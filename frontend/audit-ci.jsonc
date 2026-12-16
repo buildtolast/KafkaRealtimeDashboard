@@ -1,0 +1,10 @@
+{
+  "$schema": "https://github.com/IBM/audit-ci/raw/main/docs/schema.json",
+  // Fail on moderate, high and critical advisories.
+  "moderate": true,
+  // Every allowed advisory needs a reason. Remove entries as soon as the fix lands.
+  "allowlist": [
+    // uuid (moderate), pulled in by react-mosaic-component 6; fixed only in react-mosaic-component 7 (semver-major)
+    "GHSA-w5hq-g745-h8pq"
+  ]
+}
